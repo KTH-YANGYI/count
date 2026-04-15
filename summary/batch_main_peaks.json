@@ -1,0 +1,324 @@
+[
+  {
+    "video": "1.mp4",
+    "peak_count": 6,
+    "peak_times_s": "1.357438;3.324500;5.280687;7.248812;9.196188;11.162250",
+    "last_peak_plus_2s_s": "13.162250",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\1\\main_peaks.csv"
+  },
+  {
+    "video": "2.mp4",
+    "peak_count": 6,
+    "peak_times_s": "0.882313;2.853188;4.806312;6.772812;8.725062;10.686563",
+    "last_peak_plus_2s_s": "12.686563",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\2\\main_peaks.csv"
+  },
+  {
+    "video": "4.mp4",
+    "peak_count": 8,
+    "peak_times_s": "0.954125;2.925562;4.875375;6.843750;8.800562;20.211750;23.707375;25.550625",
+    "last_peak_plus_2s_s": "27.550625",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\4\\main_peaks.csv"
+  },
+  {
+    "video": "5.mp4",
+    "peak_count": 6,
+    "peak_times_s": "1.854750;3.808500;5.766500;7.732125;9.681500;11.646750",
+    "last_peak_plus_2s_s": "13.646750",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\5\\main_peaks.csv"
+  },
+  {
+    "video": "6.mp4",
+    "peak_count": 6,
+    "peak_times_s": "0.972187;2.944313;4.895562;6.862750;8.814625;10.775438",
+    "last_peak_plus_2s_s": "12.775438",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\6\\main_peaks.csv"
+  },
+  {
+    "video": "7.mp4",
+    "peak_count": 6,
+    "peak_times_s": "1.747000;3.719000;5.670063;7.637250;9.593687;24.499562",
+    "last_peak_plus_2s_s": "26.499562",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\7\\main_peaks.csv"
+  },
+  {
+    "video": "11.mp4",
+    "peak_count": 6,
+    "peak_times_s": "0.454813;2.405438;4.354750;6.299437;8.268625;10.207875",
+    "last_peak_plus_2s_s": "12.207875",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\11\\main_peaks.csv"
+  },
+  {
+    "video": "12.mp4",
+    "peak_count": 6,
+    "peak_times_s": "1.763375;3.669563;5.625375;7.575000;9.537125;11.490000",
+    "last_peak_plus_2s_s": "13.490000",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\12\\main_peaks.csv"
+  },
+  {
+    "video": "13.mp4",
+    "peak_count": 6,
+    "peak_times_s": "1.359375;3.316375;5.266312;7.215063;9.161625;11.112500",
+    "last_peak_plus_2s_s": "13.112500",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\13\\main_peaks.csv"
+  },
+  {
+    "video": "14.mp4",
+    "peak_count": 6,
+    "peak_times_s": "1.640562;3.606000;5.550187;7.510125;9.460062;11.410625",
+    "last_peak_plus_2s_s": "13.410625",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\14\\main_peaks.csv"
+  },
+  {
+    "video": "15.mp4",
+    "peak_count": 6,
+    "peak_times_s": "1.304437;3.264875;5.203875;7.163437;9.105562;11.074063",
+    "last_peak_plus_2s_s": "13.074063",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\15\\main_peaks.csv"
+  },
+  {
+    "video": "16.mp4",
+    "peak_count": 5,
+    "peak_times_s": "1.369438;3.310812;5.268250;7.211875;9.162375",
+    "last_peak_plus_2s_s": "11.162375",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\16\\main_peaks.csv"
+  },
+  {
+    "video": "17.mp4",
+    "peak_count": 6,
+    "peak_times_s": "1.442875;3.392375;5.330250;7.289875;9.238812;11.185187",
+    "last_peak_plus_2s_s": "13.185187",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\17\\main_peaks.csv"
+  },
+  {
+    "video": "18.mp4",
+    "peak_count": 6,
+    "peak_times_s": "0.792750;2.757500;4.699250;6.670750;8.597125;10.553812",
+    "last_peak_plus_2s_s": "12.553812",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\18\\main_peaks.csv"
+  },
+  {
+    "video": "19.mp4",
+    "peak_count": 6,
+    "peak_times_s": "0.674000;2.627813;4.580813;6.527437;8.467875;10.422062",
+    "last_peak_plus_2s_s": "12.422062",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\19\\main_peaks.csv"
+  },
+  {
+    "video": "20.mp4",
+    "peak_count": 6,
+    "peak_times_s": "1.753937;3.716250;5.660437;7.631750;9.570937;11.538250",
+    "last_peak_plus_2s_s": "13.538250",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\20\\main_peaks.csv"
+  },
+  {
+    "video": "21.mp4",
+    "peak_count": 6,
+    "peak_times_s": "0.439875;3.378625;5.338687;7.269188;9.246063;11.166500",
+    "last_peak_plus_2s_s": "13.166500",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\21\\main_peaks.csv"
+  },
+  {
+    "video": "22.mp4",
+    "peak_count": 5,
+    "peak_times_s": "0.431812;2.393375;4.336625;6.306438;8.238750",
+    "last_peak_plus_2s_s": "10.238750",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\22\\main_peaks.csv"
+  },
+  {
+    "video": "23.mp4",
+    "peak_count": 5,
+    "peak_times_s": "1.530750;3.473937;5.428750;7.375438;9.344312",
+    "last_peak_plus_2s_s": "11.344312",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\23\\main_peaks.csv"
+  },
+  {
+    "video": "25.mp4",
+    "peak_count": 6,
+    "peak_times_s": "1.053187;3.017000;4.960125;6.916062;8.880562;10.814125",
+    "last_peak_plus_2s_s": "12.814125",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\25\\main_peaks.csv"
+  },
+  {
+    "video": "26.mp4",
+    "peak_count": 5,
+    "peak_times_s": "1.772625;3.718313;5.674250;7.618000;9.588500",
+    "last_peak_plus_2s_s": "11.588500",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\26\\main_peaks.csv"
+  },
+  {
+    "video": "27.mp4",
+    "peak_count": 5,
+    "peak_times_s": "1.742250;3.689375;5.643625;7.593250;9.554125",
+    "last_peak_plus_2s_s": "11.554125",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\27\\main_peaks.csv"
+  },
+  {
+    "video": "28.mp4",
+    "peak_count": 5,
+    "peak_times_s": "1.840188;3.798625;5.759313;7.685375;9.653625",
+    "last_peak_plus_2s_s": "11.653625",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\28\\main_peaks.csv"
+  },
+  {
+    "video": "29.mp4",
+    "peak_count": 6,
+    "peak_times_s": "1.054062;3.010937;4.956938;6.928312;8.856625;10.807375",
+    "last_peak_plus_2s_s": "12.807375",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\29\\main_peaks.csv"
+  },
+  {
+    "video": "30.mp4",
+    "peak_count": 7,
+    "peak_times_s": "2.638375;4.361500;6.545250;8.065250;9.918250;12.228125;14.380875",
+    "last_peak_plus_2s_s": "16.380875",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\30\\main_peaks.csv"
+  },
+  {
+    "video": "31.mp4",
+    "peak_count": 4,
+    "peak_times_s": "1.707563;5.596563;9.497750;12.298687",
+    "last_peak_plus_2s_s": "14.298687",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\31\\main_peaks.csv"
+  },
+  {
+    "video": "32.mp4",
+    "peak_count": 5,
+    "peak_times_s": "2.275500;4.248312;6.167250;10.060750;13.958750",
+    "last_peak_plus_2s_s": "15.958750",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\32\\main_peaks.csv"
+  },
+  {
+    "video": "33.mp4",
+    "peak_count": 4,
+    "peak_times_s": "1.105563;4.995438;8.888438;12.783563",
+    "last_peak_plus_2s_s": "14.783563",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\33\\main_peaks.csv"
+  },
+  {
+    "video": "34.mp4",
+    "peak_count": 5,
+    "peak_times_s": "0.888938;4.782250;8.675562;9.653625;12.564312",
+    "last_peak_plus_2s_s": "14.564312",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\34\\main_peaks.csv"
+  },
+  {
+    "video": "35.mp4",
+    "peak_count": 3,
+    "peak_times_s": "1.050687;4.945062;8.835437",
+    "last_peak_plus_2s_s": "10.835437",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\35\\main_peaks.csv"
+  },
+  {
+    "video": "36.mp4",
+    "peak_count": 4,
+    "peak_times_s": "1.137000;5.028313;8.918625;12.818750",
+    "last_peak_plus_2s_s": "14.818750",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\36\\main_peaks.csv"
+  },
+  {
+    "video": "37.mp4",
+    "peak_count": 7,
+    "peak_times_s": "2.064000;3.981500;5.007437;7.245000;8.809750;10.925250;13.350563",
+    "last_peak_plus_2s_s": "15.350563",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\37\\main_peaks.csv"
+  },
+  {
+    "video": "38.mp4",
+    "peak_count": 5,
+    "peak_times_s": "1.148187;2.649313;5.039500;6.266625;8.930875",
+    "last_peak_plus_2s_s": "10.930875",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\38\\main_peaks.csv"
+  },
+  {
+    "video": "39.mp4",
+    "peak_count": 4,
+    "peak_times_s": "0.877437;4.768125;8.656500;12.548813",
+    "last_peak_plus_2s_s": "14.548813",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\39\\main_peaks.csv"
+  },
+  {
+    "video": "40.mp4",
+    "peak_count": 1,
+    "peak_times_s": "1.458000",
+    "last_peak_plus_2s_s": "3.458000",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\40\\main_peaks.csv"
+  },
+  {
+    "video": "41.mp4",
+    "peak_count": 9,
+    "peak_times_s": "1.021000;1.575687;2.986250;4.908625;8.810625;11.607750;13.501563;15.509375;17.580813",
+    "last_peak_plus_2s_s": "19.580813",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\41\\main_peaks.csv"
+  },
+  {
+    "video": "42.mp4",
+    "peak_count": 3,
+    "peak_times_s": "1.616000;5.505813;9.405313",
+    "last_peak_plus_2s_s": "11.405313",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\42\\main_peaks.csv"
+  },
+  {
+    "video": "43.mp4",
+    "peak_count": 6,
+    "peak_times_s": "0.597187;2.571813;4.487375;8.380000;12.277313;14.519937",
+    "last_peak_plus_2s_s": "16.519937",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\43\\main_peaks.csv"
+  },
+  {
+    "video": "44.mp4",
+    "peak_count": 6,
+    "peak_times_s": "0.026250;2.007000;3.923000;7.816500;11.704062;17.814500",
+    "last_peak_plus_2s_s": "19.814500",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\44\\main_peaks.csv"
+  },
+  {
+    "video": "45.mp4",
+    "peak_count": 6,
+    "peak_times_s": "0.375312;2.354125;4.274188;8.162125;12.052750;18.792750",
+    "last_peak_plus_2s_s": "20.792750",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\45\\main_peaks.csv"
+  },
+  {
+    "video": "46.mp4",
+    "peak_count": 5,
+    "peak_times_s": "0.255812;2.234938;4.150750;8.038063;11.937625",
+    "last_peak_plus_2s_s": "13.937625",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\46\\main_peaks.csv"
+  },
+  {
+    "video": "47.mp4",
+    "peak_count": 4,
+    "peak_times_s": "0.484500;4.378438;8.265625;13.034250",
+    "last_peak_plus_2s_s": "15.034250",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\47\\main_peaks.csv"
+  },
+  {
+    "video": "48.mp4",
+    "peak_count": 4,
+    "peak_times_s": "3.237625;7.130625;11.020375;14.082250",
+    "last_peak_plus_2s_s": "16.082250",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\48\\main_peaks.csv"
+  },
+  {
+    "video": "49.mp4",
+    "peak_count": 7,
+    "peak_times_s": "0.012375;1.978563;3.904187;7.790188;11.683938;15.566688;17.766250",
+    "last_peak_plus_2s_s": "19.766250",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\49\\main_peaks.csv"
+  },
+  {
+    "video": "50.mp4",
+    "peak_count": 7,
+    "peak_times_s": "4.889750;6.975688;10.210688;11.977875;16.085812;18.270063;23.464063",
+    "last_peak_plus_2s_s": "25.464063",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\50\\main_peaks.csv"
+  },
+  {
+    "video": "51.mp4",
+    "peak_count": 6,
+    "peak_times_s": "2.240063;4.205750;6.131750;8.106188;10.030313;13.928562",
+    "last_peak_plus_2s_s": "15.928562",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\51\\main_peaks.csv"
+  }
+]

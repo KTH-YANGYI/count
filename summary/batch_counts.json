@@ -1,0 +1,462 @@
+[
+  {
+    "video": "1.mp4",
+    "final_count": 7,
+    "audio_candidates": 6,
+    "used_audio_candidates": 6,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\1\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\1\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\1\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\1\\audio.wav"
+  },
+  {
+    "video": "2.mp4",
+    "final_count": 6,
+    "audio_candidates": 6,
+    "used_audio_candidates": 6,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\2\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\2\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\2\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\2\\audio.wav"
+  },
+  {
+    "video": "4.mp4",
+    "final_count": 5,
+    "audio_candidates": 8,
+    "used_audio_candidates": 5,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\4\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\4\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\4\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\4\\audio.wav"
+  },
+  {
+    "video": "5.mp4",
+    "final_count": 7,
+    "audio_candidates": 6,
+    "used_audio_candidates": 6,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\5\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\5\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\5\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\5\\audio.wav"
+  },
+  {
+    "video": "6.mp4",
+    "final_count": 6,
+    "audio_candidates": 6,
+    "used_audio_candidates": 5,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\6\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\6\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\6\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\6\\audio.wav"
+  },
+  {
+    "video": "7.mp4",
+    "final_count": 6,
+    "audio_candidates": 6,
+    "used_audio_candidates": 5,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\7\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\7\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\7\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\7\\audio.wav"
+  },
+  {
+    "video": "11.mp4",
+    "final_count": 5,
+    "audio_candidates": 6,
+    "used_audio_candidates": 5,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\11\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\11\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\11\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\11\\audio.wav"
+  },
+  {
+    "video": "12.mp4",
+    "final_count": 2,
+    "audio_candidates": 6,
+    "used_audio_candidates": 0,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\12\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\12\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\12\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\12\\audio.wav"
+  },
+  {
+    "video": "13.mp4",
+    "final_count": 4,
+    "audio_candidates": 6,
+    "used_audio_candidates": 2,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\13\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\13\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\13\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\13\\audio.wav"
+  },
+  {
+    "video": "14.mp4",
+    "final_count": 6,
+    "audio_candidates": 6,
+    "used_audio_candidates": 6,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\14\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\14\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\14\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\14\\audio.wav"
+  },
+  {
+    "video": "15.mp4",
+    "final_count": 7,
+    "audio_candidates": 6,
+    "used_audio_candidates": 6,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\15\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\15\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\15\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\15\\audio.wav"
+  },
+  {
+    "video": "16.mp4",
+    "final_count": 3,
+    "audio_candidates": 5,
+    "used_audio_candidates": 2,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\16\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\16\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\16\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\16\\audio.wav"
+  },
+  {
+    "video": "17.mp4",
+    "final_count": 3,
+    "audio_candidates": 6,
+    "used_audio_candidates": 3,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\17\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\17\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\17\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\17\\audio.wav"
+  },
+  {
+    "video": "18.mp4",
+    "final_count": 6,
+    "audio_candidates": 6,
+    "used_audio_candidates": 2,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\18\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\18\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\18\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\18\\audio.wav"
+  },
+  {
+    "video": "19.mp4",
+    "final_count": 3,
+    "audio_candidates": 6,
+    "used_audio_candidates": 0,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\19\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\19\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\19\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\19\\audio.wav"
+  },
+  {
+    "video": "20.mp4",
+    "final_count": 6,
+    "audio_candidates": 6,
+    "used_audio_candidates": 1,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\20\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\20\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\20\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\20\\audio.wav"
+  },
+  {
+    "video": "21.mp4",
+    "final_count": 2,
+    "audio_candidates": 6,
+    "used_audio_candidates": 0,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\21\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\21\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\21\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\21\\audio.wav"
+  },
+  {
+    "video": "22.mp4",
+    "final_count": 2,
+    "audio_candidates": 5,
+    "used_audio_candidates": 1,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\22\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\22\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\22\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\22\\audio.wav"
+  },
+  {
+    "video": "23.mp4",
+    "final_count": 6,
+    "audio_candidates": 5,
+    "used_audio_candidates": 5,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\23\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\23\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\23\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\23\\audio.wav"
+  },
+  {
+    "video": "25.mp4",
+    "final_count": 7,
+    "audio_candidates": 6,
+    "used_audio_candidates": 3,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\25\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\25\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\25\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\25\\audio.wav"
+  },
+  {
+    "video": "26.mp4",
+    "final_count": 1,
+    "audio_candidates": 5,
+    "used_audio_candidates": 0,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\26\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\26\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\26\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\26\\audio.wav"
+  },
+  {
+    "video": "27.mp4",
+    "final_count": 6,
+    "audio_candidates": 5,
+    "used_audio_candidates": 4,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\27\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\27\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\27\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\27\\audio.wav"
+  },
+  {
+    "video": "28.mp4",
+    "final_count": 1,
+    "audio_candidates": 5,
+    "used_audio_candidates": 1,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\28\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\28\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\28\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\28\\audio.wav"
+  },
+  {
+    "video": "29.mp4",
+    "final_count": 7,
+    "audio_candidates": 6,
+    "used_audio_candidates": 6,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\29\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\29\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\29\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\29\\audio.wav"
+  },
+  {
+    "video": "30.mp4",
+    "final_count": 7,
+    "audio_candidates": 7,
+    "used_audio_candidates": 0,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\30\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\30\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\30\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\30\\audio.wav"
+  },
+  {
+    "video": "31.mp4",
+    "final_count": 9,
+    "audio_candidates": 4,
+    "used_audio_candidates": 3,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\31\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\31\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\31\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\31\\audio.wav"
+  },
+  {
+    "video": "32.mp4",
+    "final_count": 8,
+    "audio_candidates": 5,
+    "used_audio_candidates": 5,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\32\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\32\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\32\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\32\\audio.wav"
+  },
+  {
+    "video": "33.mp4",
+    "final_count": 8,
+    "audio_candidates": 4,
+    "used_audio_candidates": 4,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\33\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\33\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\33\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\33\\audio.wav"
+  },
+  {
+    "video": "34.mp4",
+    "final_count": 10,
+    "audio_candidates": 5,
+    "used_audio_candidates": 4,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\34\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\34\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\34\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\34\\audio.wav"
+  },
+  {
+    "video": "35.mp4",
+    "final_count": 8,
+    "audio_candidates": 3,
+    "used_audio_candidates": 3,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\35\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\35\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\35\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\35\\audio.wav"
+  },
+  {
+    "video": "36.mp4",
+    "final_count": 10,
+    "audio_candidates": 4,
+    "used_audio_candidates": 4,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\36\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\36\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\36\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\36\\audio.wav"
+  },
+  {
+    "video": "37.mp4",
+    "final_count": 8,
+    "audio_candidates": 7,
+    "used_audio_candidates": 3,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\37\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\37\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\37\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\37\\audio.wav"
+  },
+  {
+    "video": "38.mp4",
+    "final_count": 9,
+    "audio_candidates": 5,
+    "used_audio_candidates": 3,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\38\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\38\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\38\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\38\\audio.wav"
+  },
+  {
+    "video": "39.mp4",
+    "final_count": 10,
+    "audio_candidates": 4,
+    "used_audio_candidates": 4,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\39\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\39\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\39\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\39\\audio.wav"
+  },
+  {
+    "video": "40.mp4",
+    "final_count": 9,
+    "audio_candidates": 1,
+    "used_audio_candidates": 0,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\40\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\40\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\40\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\40\\audio.wav"
+  },
+  {
+    "video": "41.mp4",
+    "final_count": 8,
+    "audio_candidates": 9,
+    "used_audio_candidates": 4,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\41\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\41\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\41\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\41\\audio.wav"
+  },
+  {
+    "video": "42.mp4",
+    "final_count": 6,
+    "audio_candidates": 3,
+    "used_audio_candidates": 3,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\42\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\42\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\42\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\42\\audio.wav"
+  },
+  {
+    "video": "43.mp4",
+    "final_count": 8,
+    "audio_candidates": 6,
+    "used_audio_candidates": 5,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\43\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\43\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\43\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\43\\audio.wav"
+  },
+  {
+    "video": "44.mp4",
+    "final_count": 9,
+    "audio_candidates": 6,
+    "used_audio_candidates": 5,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\44\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\44\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\44\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\44\\audio.wav"
+  },
+  {
+    "video": "45.mp4",
+    "final_count": 7,
+    "audio_candidates": 6,
+    "used_audio_candidates": 4,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\45\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\45\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\45\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\45\\audio.wav"
+  },
+  {
+    "video": "46.mp4",
+    "final_count": 8,
+    "audio_candidates": 5,
+    "used_audio_candidates": 4,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\46\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\46\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\46\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\46\\audio.wav"
+  },
+  {
+    "video": "47.mp4",
+    "final_count": 8,
+    "audio_candidates": 4,
+    "used_audio_candidates": 2,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\47\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\47\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\47\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\47\\audio.wav"
+  },
+  {
+    "video": "48.mp4",
+    "final_count": 8,
+    "audio_candidates": 4,
+    "used_audio_candidates": 3,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\48\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\48\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\48\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\48\\audio.wav"
+  },
+  {
+    "video": "49.mp4",
+    "final_count": 9,
+    "audio_candidates": 7,
+    "used_audio_candidates": 6,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\49\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\49\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\49\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\49\\audio.wav"
+  },
+  {
+    "video": "50.mp4",
+    "final_count": 9,
+    "audio_candidates": 7,
+    "used_audio_candidates": 3,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\50\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\50\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\50\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\50\\audio.wav"
+  },
+  {
+    "video": "51.mp4",
+    "final_count": 8,
+    "audio_candidates": 6,
+    "used_audio_candidates": 6,
+    "summary_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\51\\summary.json",
+    "events_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\51\\events.csv",
+    "main_peaks_csv_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\51\\main_peaks.csv",
+    "wav_path": "C:\\Users\\18046\\Desktop\\master\\masterthesis\\count\\outputs\\batch_20260415_peakinterval12\\51\\audio.wav"
+  }
+]

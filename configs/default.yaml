@@ -1,0 +1,37 @@
+audio:
+  target_sr: 16000
+  bandpass_low_hz: 300
+  bandpass_high_hz: 3000
+  envelope_smooth_ms: 20
+  baseline_window_s: 1.0
+  high_k: 5.0
+  low_k: 2.5
+  merge_gap_ms: 80
+  min_event_ms: 10
+  max_event_ms: 400
+  min_cycle_gap_ms: 350
+  main_peak_lockout_ms: 1300
+  main_peak_prominence_quantile: 0.80
+  main_peak_prominence_ratio: 0.45
+  main_peak_prominence_threshold_scale: 0.85
+  main_peak_min_relative_height: 0.50
+  turning_rms_window_ms: 50
+  turning_trend_window_ms: 260
+  turning_pre_smooth_ms: 120
+  turning_smooth_ms: 550
+  turning_min_drop: 0.010
+  turning_min_drop_ratio: 0.08
+  turning_min_reference_peak_for_ratio: 0.03
+  turning_target_gap_s: 2.0
+  turning_selection_min_gap_s: 1.70
+  turning_selection_max_gap_s: 2.50
+  turning_selection_reset_gap_s: 10.0
+  turning_interval_min_gap_s: 1.20
+  turning_start_margin_s: 1.0
+  turning_tail_fraction: 0.20
+  turning_end_margin_s: 1.0
+  turning_valley_max_relative_deviation: 0.50
+  turning_valley_consistency_min_points: 3
+
+output:
+  save_plots: true
