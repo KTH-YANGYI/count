@@ -1,81 +1,156 @@
 # Bend Counter
 
-This project extracts audio from an MP4 file and counts bending events from the
-audio signal. The current implementation is audio-only and does not use any
-video-side event detection or fusion logic.
+Bend Counter analyzes bending-test videos by using the audio track to select
+event timestamps, then exports review/training frames from those timestamps.
+The event-selection logic is audio based; video pixels are not used to decide
+where events occur.
 
-## Runtime requirements
+The current frame exporter is optimized for iPhone MOV files, including
+HDR/HLG/Dolby Vision clips. It uses macOS AVFoundation and ColorSync so saved
+PNG frames visually match the QuickTime-style system rendering much more
+closely than OpenCV frame extraction.
 
-- Python 3.11+
-- `ffmpeg` available on `PATH` for audio extraction, or `imageio-ffmpeg` installed
-- `numpy`, `scipy`, `opencv-python`, `matplotlib`
+## What The Pipeline Does
 
-The current code does not require `PyYAML` or `pytest` at runtime. If those
-packages are not installed, the project still runs with the bundled minimal
-YAML parser and `unittest` test suite.
+1. Extract mono WAV audio from a video.
+2. Filter and score the waveform for bending-stroke events.
+3. Select event timestamps from the audio signal.
+4. Export frames at those timestamps through AVFoundation/ColorSync.
+5. Write CSV/JSON summaries, keyframes, frame strips, plots, and contact sheets.
 
-## Quick start
+## Requirements
 
-```powershell
-$env:PYTHONPATH = "src"
-python -m bend_counter.cli `
-  --video "C:\path\to\4.mp4" `
-  --config "configs\default.yaml" `
-  --output "outputs\run_demo"
+- macOS for AVFoundation frame export.
+- Python 3.11+.
+- `ffmpeg` and `ffprobe` available in the active environment or on `PATH`.
+- Python packages: `numpy`, `scipy`, `opencv-python`, `matplotlib`,
+  `imageio-ffmpeg`, `PyYAML`.
+
+The project has been run with the local conda environment:
+
+```bash
+/Users/yangyi/miniforge3/envs/bend-counter/bin/python
 ```
 
-## Current pipeline
+## Install
 
-For each video, the code runs:
+```bash
+python -m pip install -e .
+```
 
-1. Extract mono WAV audio from the MP4.
-2. Band-pass filter the waveform and build a smoothed envelope.
-3. Detect main peaks from the envelope.
-4. Build a slower trend envelope and detect valley candidates.
-5. Filter valleys by depth, timing consistency, gap limits, and start/end
-   margins.
-6. Count the remaining valleys as final bending events.
+For ad-hoc runs from the repository root, setting `PYTHONPATH=src` is also
+enough:
 
-## Outputs
+```bash
+export PYTHONPATH=src
+```
 
-Each run writes:
+## Single Video Audio Analysis
+
+```bash
+PYTHONPATH=src python -m bend_counter.cli \
+  --video "/path/to/video.MOV" \
+  --config "configs/default.yaml" \
+  --output "outputs/run_demo"
+```
+
+This writes:
 
 - `summary.json`
 - `events.csv`
-- `audio_envelope.png`
 - `main_peaks.csv`
 - `audio.wav`
+- `audio_envelope.png`
 - `config_used.yaml`
 
-Batch runs additionally write:
+## Max-Stroke Event Detection With AV Frames
 
-- `batch_counts.csv`
-- `batch_counts.json`
-- `batch_main_peaks.csv`
-- `batch_main_peaks.json`
-- `batch_failures.json`
-- `batch_artifact_summary.json`
+Use this command when you want the full event-selection pipeline plus
+AVFoundation-rendered keyframes:
 
-`batch_artifact_summary.json` is the single-file bundle for each processed
-video. It includes the `wav` path, peak rows, raw valley candidate rows, final
-valley rows, event rows, and the corresponding time points.
-
-## Batch run
-
-```powershell
-$env:PYTHONPATH = "src"
-python -m bend_counter.batch `
-  --video-dir "C:\path\to\videos" `
-  --config "configs\default.yaml" `
-  --output-root "outputs\batch_run"
+```bash
+PYTHONPATH=src python -m bend_counter.max_stroke_cli \
+  --video "/path/to/IMG_0241.MOV" \
+  --config "configs/default.yaml" \
+  --output "outputs/max_stroke_img0241"
 ```
 
-The batch command expects video filenames such as `1.mp4`, `2.mp4`, `3.mp4`,
-because files are sorted by the numeric stem.
+The default `max_stroke.keyframe_export_mode` is `avfoundation_srgb`. The audio
+algorithm selects timestamps; AVFoundation only renders frames for those already
+selected timestamps.
+
+Key frame outputs are written under:
+
+- `keyframes_avfoundation_srgb/`
+- `frame_strips_avfoundation_srgb/`
+- `contact_sheet.png`
+- `valid_contact_sheet.png`
+- `max_stroke_events.csv`
+- `valid_events.csv`
+
+## Batch Max-Stroke Run
+
+```bash
+PYTHONPATH=src python -m bend_counter.max_stroke_batch \
+  --video-dir "/path/to/videos" \
+  --config "configs/default.yaml" \
+  --output-root "outputs/max_stroke_batch"
+```
+
+The batch iterator accepts `.mov`, `.mp4`, and `.m4v` files and sorts filenames
+naturally.
+
+## Export Frames From Existing Event CSV
+
+If timestamps have already been selected, export only AVFoundation/ColorSync
+frames:
+
+```bash
+PYTHONPATH=src python -m bend_counter.quicktime_frame_match \
+  --video-path "/path/to/IMG_0241.MOV" \
+  --events-csv "outputs/max_stroke_img0241/max_stroke_events.csv" \
+  --output-dir "outputs/av_frames" \
+  --preserve-orientation \
+  --tone-map-hdr \
+  --output-format png
+```
+
+You can also export by explicit timestamps:
+
+```bash
+PYTHONPATH=src python -m bend_counter.quicktime_frame_match \
+  --video-path "/path/to/IMG_0241.MOV" \
+  --frame-times-sec "9.365187,11.325875,13.267125" \
+  --output-dir "outputs/av_frames"
+```
+
+Or by PTS-sorted frame indices:
+
+```bash
+PYTHONPATH=src python -m bend_counter.quicktime_frame_match \
+  --video-path "/path/to/IMG_0241.MOV" \
+  --frame-indices "688,689,690,691,692" \
+  --output-dir "outputs/event008_nearby"
+```
+
+This exporter writes:
+
+- `metadata_summary.json`
+- `packet_timing_summary.json`
+- `frame_requests.csv`
+- `avfoundation_srgb/event_*.png`
+- `avfoundation_srgb/avfoundation_srgb_manifest.csv`
+
+## Why AVFoundation
+
+iPhone HDR/Dolby Vision videos can look wrong when frames are read with OpenCV:
+brightness, contrast, and color mapping may differ from QuickTime Player. This
+project therefore keeps OpenCV out of the final frame-rendering path and uses
+AVFoundation/CoreImage/ColorSync to produce 8-bit sRGB images suitable for
+annotation and deep-learning datasets.
 
 ## Tests
 
-```powershell
-$env:PYTHONPATH = "src"
-python -m unittest discover -s tests -v
+```bash
+PYTHONPATH=src python -m unittest discover -s tests -v
 ```

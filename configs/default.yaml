@@ -87,10 +87,8 @@ max_stroke:
   end_margin_sec: 1.0
   contact_sheet_columns: 8
   contact_sheet_thumb_width: 220
-  keyframe_export_mode: opencv
-  hlg_sdr_percentile: 99.8
-  hlg_sdr_exposure: 1.0
-  quicklook_render_size: 1920
+  keyframe_export_mode: avfoundation_srgb
+  avfoundation_clang_cache_dir: /private/tmp/codex-clang-cache
   legacy_envelope_smooth_ms: 20
   legacy_baseline_window_sec: 1.0
   legacy_high_k: 5.0

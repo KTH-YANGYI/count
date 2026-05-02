@@ -13,6 +13,7 @@ import numpy as np
 from scipy import signal
 from scipy.ndimage import median_filter, uniform_filter1d
 
+from .avfoundation_export import AVFrameRequest, export_avfoundation_frames
 from .audio_processing import (
     bandpass_filter,
     compute_hilbert_envelope,
@@ -26,7 +27,6 @@ from .audio_processing import (
     smooth_envelope,
 )
 from .config import load_config
-from .hdr_export import extract_hlg_sdr_frame, save_hlg_sdr_frame, save_quicklook_srgb_png
 from .io_utils import ensure_dir, write_config_snapshot
 from .types import (
     AudioScoreSeries,
@@ -139,10 +139,8 @@ DEFAULT_MAX_STROKE_CONFIG: dict[str, Any] = {
     "end_margin_sec": 1.0,
     "contact_sheet_columns": 8,
     "contact_sheet_thumb_width": 220,
-    "keyframe_export_mode": "opencv",
-    "hlg_sdr_percentile": 99.8,
-    "hlg_sdr_exposure": 1.0,
-    "quicklook_render_size": 1920,
+    "keyframe_export_mode": "avfoundation_srgb",
+    "avfoundation_clang_cache_dir": "/private/tmp/codex-clang-cache",
     "legacy_envelope_smooth_ms": 20.0,
     "legacy_baseline_window_sec": 1.0,
     "legacy_high_k": 5.0,
@@ -1215,204 +1213,81 @@ def _write_csv(path: str | Path, fieldnames: list[str], rows: list[dict[str, obj
         writer.writerows(rows)
 
 
-def save_keyframes(
-    video_path: str | Path,
-    events: list[MaxStrokeEvent],
-    keyframe_dir: str | Path,
-) -> dict[int, Path]:
-    output_dir = ensure_dir(keyframe_dir)
-    paths: dict[int, Path] = {}
-    capture = cv2.VideoCapture(str(video_path))
-    if not capture.isOpened():
-        raise RuntimeError(f"Unable to open video for keyframes: {video_path}")
-    for event in events:
-        capture.set(cv2.CAP_PROP_POS_FRAMES, event.frame_index)
-        ok, frame = capture.read()
-        if not ok:
-            continue
-        path = output_dir / f"event_{event.event_index:04d}.jpg"
-        cv2.imwrite(str(path), frame)
-        paths[event.event_index] = path.resolve()
-    capture.release()
-    return paths
-
-
-def save_keyframes_hlg_sdr(
+def save_keyframes_avfoundation_srgb(
     video_path: str | Path,
     events: list[MaxStrokeEvent],
     keyframe_dir: str | Path,
     *,
-    width: int,
-    height: int,
-    percentile: float = 99.8,
-    exposure: float = 1.0,
+    output_format: str = "png",
+    preserve_orientation: bool = True,
+    clang_cache_dir: str = "/private/tmp/codex-clang-cache",
 ) -> dict[int, Path]:
     output_dir = ensure_dir(keyframe_dir)
-    paths: dict[int, Path] = {}
-    for event in events:
-        path = output_dir / f"event_{event.event_index:04d}.png"
-        paths[event.event_index] = save_hlg_sdr_frame(
-            video_path,
-            event.timestamp_sec,
-            path,
-            width,
-            height,
-            percentile=percentile,
-            exposure=exposure,
-        )
-    return paths
+    rows = export_avfoundation_frames(
+        video_path,
+        [AVFrameRequest(event.event_index, event.timestamp_sec) for event in events],
+        output_dir,
+        output_format=output_format,
+        preserve_orientation=preserve_orientation,
+        tone_map_hdr=True,
+        clang_cache_dir=clang_cache_dir,
+    )
+    return {
+        int(row["event_index"]): Path(row["output_path"]).resolve()
+        for row in rows
+        if row.get("output_path")
+    }
 
 
-def save_keyframes_quicklook_srgb(
-    video_path: str | Path,
-    events: list[MaxStrokeEvent],
-    keyframe_dir: str | Path,
-    *,
-    size: int = 1920,
-) -> dict[int, Path]:
-    output_dir = ensure_dir(keyframe_dir)
-    paths: dict[int, Path] = {}
-    for event in events:
-        path = output_dir / f"event_{event.event_index:04d}.png"
-        paths[event.event_index] = save_quicklook_srgb_png(
-            video_path,
-            event.timestamp_sec,
-            path,
-            size=size,
-        )
-    return paths
-
-
-def save_event_frame_strips(
+def save_event_frame_strips_avfoundation_srgb(
     video_path: str | Path,
     events: list[MaxStrokeEvent],
     strip_dir: str | Path,
-    fps: float,
+    *,
+    output_format: str = "png",
+    preserve_orientation: bool = True,
+    clang_cache_dir: str = "/private/tmp/codex-clang-cache",
     offsets_sec: tuple[float, float, float] = (-0.2, 0.0, 0.2),
     thumb_width: int = 220,
 ) -> dict[int, Path]:
     output_dir = ensure_dir(strip_dir)
-    paths: dict[int, Path] = {}
-    capture = cv2.VideoCapture(str(video_path))
-    if not capture.isOpened():
-        raise RuntimeError(f"Unable to open video for frame strips: {video_path}")
-    max_frame = int(capture.get(cv2.CAP_PROP_FRAME_COUNT)) - 1
+    temp_frame_dir = ensure_dir(output_dir / "_av_frames")
+    av_requests: list[AVFrameRequest] = []
     for event in events:
-        thumbs: list[np.ndarray] = []
-        for offset in offsets_sec:
-            frame_index = max(0, min(max_frame, int(round((event.timestamp_sec + offset) * fps))))
-            capture.set(cv2.CAP_PROP_POS_FRAMES, frame_index)
-            ok, frame = capture.read()
-            if not ok:
-                frame = np.zeros((160, thumb_width, 3), dtype=np.uint8)
-            height, width = frame.shape[:2]
-            thumb_height = max(1, int(round(height * thumb_width / max(1, width))))
-            thumb = cv2.resize(frame, (thumb_width, thumb_height), interpolation=cv2.INTER_AREA)
-            cv2.rectangle(thumb, (0, 0), (thumb_width, 28), (0, 0, 0), -1)
-            label = f"{offset:+.1f}s f{frame_index}"
-            cv2.putText(thumb, label, (6, 18), cv2.FONT_HERSHEY_SIMPLEX, 0.45, (255, 255, 255), 1, cv2.LINE_AA)
-            if abs(offset) < 1e-6:
-                cv2.rectangle(thumb, (1, 1), (thumb_width - 2, thumb_height - 2), (0, 0, 255), 3)
-            thumbs.append(thumb)
-        strip = np.hstack(thumbs)
-        cv2.rectangle(strip, (0, 28), (strip.shape[1], 54), (0, 0, 0), -1)
-        review = f" review={event.review_reasons}" if event.review_required else ""
-        label = (
-            f"#{event.event_index:04d} {event.timestamp_sec:.3f}s "
-            f"{event.phase_label} {event.confidence_label} {event.detection_type}{review}"
-        )
-        cv2.putText(strip, label[:120], (6, 47), cv2.FONT_HERSHEY_SIMPLEX, 0.45, (255, 255, 255), 1, cv2.LINE_AA)
-        path = output_dir / f"event_{event.event_index:04d}_strip.jpg"
-        cv2.imwrite(str(path), strip)
-        paths[event.event_index] = path.resolve()
-    capture.release()
-    return paths
-
-
-def save_event_frame_strips_quicklook_srgb(
-    video_path: str | Path,
-    events: list[MaxStrokeEvent],
-    strip_dir: str | Path,
-    fps: float,
-    *,
-    size: int = 1920,
-    offsets_sec: tuple[float, float, float] = (-0.2, 0.0, 0.2),
-    thumb_width: int = 220,
-) -> dict[int, Path]:
-    output_dir = ensure_dir(strip_dir)
-    paths: dict[int, Path] = {}
-    temp_frame_dir = ensure_dir(output_dir / "_frames")
-    for event in events:
-        thumbs: list[np.ndarray] = []
-        for offset in offsets_sec:
+        for offset_index, offset in enumerate(offsets_sec):
+            export_index = event.event_index * 10 + offset_index
             timestamp = max(0.0, event.timestamp_sec + offset)
-            frame_index = int(round(timestamp * fps))
-            frame_path = temp_frame_dir / f"event_{event.event_index:04d}_{offset:+.1f}.png"
-            save_quicklook_srgb_png(video_path, timestamp, frame_path, size=size)
-            frame = cv2.imread(str(frame_path))
-            frame_path.unlink(missing_ok=True)
+            av_requests.append(AVFrameRequest(export_index, timestamp))
+
+    rows = export_avfoundation_frames(
+        video_path,
+        av_requests,
+        temp_frame_dir,
+        output_format=output_format,
+        preserve_orientation=preserve_orientation,
+        tone_map_hdr=True,
+        clang_cache_dir=clang_cache_dir,
+    )
+    frame_paths = {
+        int(row["event_index"]): Path(row["output_path"])
+        for row in rows
+        if row.get("output_path")
+    }
+
+    paths: dict[int, Path] = {}
+    for event in events:
+        thumbs: list[np.ndarray] = []
+        for offset_index, offset in enumerate(offsets_sec):
+            export_index = event.event_index * 10 + offset_index
+            frame_path = frame_paths.get(export_index)
+            frame = cv2.imread(str(frame_path)) if frame_path is not None else None
             if frame is None:
                 frame = np.zeros((160, thumb_width, 3), dtype=np.uint8)
             height, width = frame.shape[:2]
             thumb_height = max(1, int(round(height * thumb_width / max(1, width))))
             thumb = cv2.resize(frame, (thumb_width, thumb_height), interpolation=cv2.INTER_AREA)
             cv2.rectangle(thumb, (0, 0), (thumb_width, 28), (0, 0, 0), -1)
-            label = f"{offset:+.1f}s f{frame_index}"
-            cv2.putText(thumb, label, (6, 18), cv2.FONT_HERSHEY_SIMPLEX, 0.45, (255, 255, 255), 1, cv2.LINE_AA)
-            if abs(offset) < 1e-6:
-                cv2.rectangle(thumb, (1, 1), (thumb_width - 2, thumb_height - 2), (0, 0, 255), 3)
-            thumbs.append(thumb)
-        strip = np.hstack(thumbs)
-        cv2.rectangle(strip, (0, 28), (strip.shape[1], 54), (0, 0, 0), -1)
-        review = f" review={event.review_reasons}" if event.review_required else ""
-        label = (
-            f"#{event.event_index:04d} {event.timestamp_sec:.3f}s "
-            f"{event.phase_label} {event.confidence_label} {event.detection_type}{review}"
-        )
-        cv2.putText(strip, label[:120], (6, 47), cv2.FONT_HERSHEY_SIMPLEX, 0.45, (255, 255, 255), 1, cv2.LINE_AA)
-        path = output_dir / f"event_{event.event_index:04d}_strip.png"
-        cv2.imwrite(str(path), strip)
-        paths[event.event_index] = path.resolve()
-    try:
-        temp_frame_dir.rmdir()
-    except OSError:
-        pass
-    return paths
-
-
-def save_event_frame_strips_hlg_sdr(
-    video_path: str | Path,
-    events: list[MaxStrokeEvent],
-    strip_dir: str | Path,
-    fps: float,
-    *,
-    width: int,
-    height: int,
-    percentile: float = 99.8,
-    exposure: float = 1.0,
-    offsets_sec: tuple[float, float, float] = (-0.2, 0.0, 0.2),
-    thumb_width: int = 220,
-) -> dict[int, Path]:
-    output_dir = ensure_dir(strip_dir)
-    paths: dict[int, Path] = {}
-    for event in events:
-        thumbs: list[np.ndarray] = []
-        for offset in offsets_sec:
-            timestamp = max(0.0, event.timestamp_sec + offset)
-            frame_index = int(round(timestamp * fps))
-            rgb = extract_hlg_sdr_frame(
-                video_path,
-                timestamp,
-                width,
-                height,
-                percentile=percentile,
-                exposure=exposure,
-            )
-            frame = cv2.cvtColor(rgb, cv2.COLOR_RGB2BGR)
-            thumb_height = max(1, int(round(height * thumb_width / max(1, width))))
-            thumb = cv2.resize(frame, (thumb_width, thumb_height), interpolation=cv2.INTER_AREA)
-            cv2.rectangle(thumb, (0, 0), (thumb_width, 28), (0, 0, 0), -1)
-            label = f"{offset:+.1f}s f{frame_index}"
+            label = f"{offset:+.1f}s"
             cv2.putText(thumb, label, (6, 18), cv2.FONT_HERSHEY_SIMPLEX, 0.45, (255, 255, 255), 1, cv2.LINE_AA)
             if abs(offset) < 1e-6:
                 cv2.rectangle(thumb, (1, 1), (thumb_width - 2, thumb_height - 2), (0, 0, 255), 3)
@@ -1530,10 +1405,8 @@ def _write_summary(
         "video_duration_sec": round(analysis.video_duration_sec, 6),
         "estimated_period_sec": round(analysis.estimated_period_sec, 6),
         "audio_to_frame_offset_sec": float(config["audio_to_frame_offset_sec"]),
-        "keyframe_export_mode": str(config.get("keyframe_export_mode", "opencv")),
-        "hlg_sdr_percentile": float(config.get("hlg_sdr_percentile", 99.8)),
-        "hlg_sdr_exposure": float(config.get("hlg_sdr_exposure", 1.0)),
-        "quicklook_render_size": int(config.get("quicklook_render_size", 1920)),
+        "keyframe_export_mode": str(config.get("keyframe_export_mode", "avfoundation_srgb")),
+        "avfoundation_clang_cache_dir": str(config.get("avfoundation_clang_cache_dir", "/private/tmp/codex-clang-cache")),
         "keyframe_count": len(keyframe_paths),
         "diagnostics_dir": str(diagnostics_dir),
         "notes": [
@@ -1573,60 +1446,27 @@ def run_max_stroke_video(
     )
     _finalize_event_review_fields(analysis.events, config)
 
-    keyframe_mode = str(config.get("keyframe_export_mode", "opencv")).lower()
-    use_hlg_sdr = keyframe_mode == "hlg_sdr"
-    use_quicklook_srgb = keyframe_mode in {"quicklook_srgb", "quicktime_srgb", "quicklook-srgb"}
-    if use_quicklook_srgb:
-        keyframe_dir = output_dir / "keyframes_quicktime_srgb"
-        strip_dir = output_dir / "frame_strips_quicktime_srgb"
-    elif use_hlg_sdr:
-        keyframe_dir = output_dir / "keyframes_sdr"
-        strip_dir = output_dir / "frame_strips_sdr"
-    else:
-        keyframe_dir = output_dir / "keyframes"
-        strip_dir = output_dir / "frame_strips"
+    keyframe_mode = str(config.get("keyframe_export_mode", "avfoundation_srgb")).lower()
+    if keyframe_mode not in {"avfoundation_srgb", "avfoundation", "av"}:
+        raise RuntimeError(
+            "Only keyframe_export_mode=avfoundation_srgb is supported in the cleaned pipeline."
+        )
+    keyframe_dir = output_dir / "keyframes_avfoundation_srgb"
+    strip_dir = output_dir / "frame_strips_avfoundation_srgb"
     diagnostics_dir = ensure_dir(output_dir / "diagnostics")
-    if use_quicklook_srgb:
-        keyframe_paths = save_keyframes_quicklook_srgb(
-            video_path,
-            analysis.events,
-            keyframe_dir,
-            size=int(config["quicklook_render_size"]),
-        )
-    elif use_hlg_sdr:
-        keyframe_paths = save_keyframes_hlg_sdr(
-            video_path,
-            analysis.events,
-            keyframe_dir,
-            width=width,
-            height=height,
-            percentile=float(config["hlg_sdr_percentile"]),
-            exposure=float(config["hlg_sdr_exposure"]),
-        )
-    else:
-        keyframe_paths = save_keyframes(video_path, analysis.events, keyframe_dir)
-    if use_quicklook_srgb:
-        frame_strip_paths = save_event_frame_strips_quicklook_srgb(
-            video_path,
-            analysis.events,
-            strip_dir,
-            fps=fps,
-            size=int(config["quicklook_render_size"]),
-        )
-    elif use_hlg_sdr:
-        frame_strip_paths = save_event_frame_strips_hlg_sdr(
-            video_path,
-            analysis.events,
-            strip_dir,
-            fps=fps,
-            width=width,
-            height=height,
-            percentile=float(config["hlg_sdr_percentile"]),
-            exposure=float(config["hlg_sdr_exposure"]),
-        )
-    else:
-        frame_strip_paths = save_event_frame_strips(video_path, analysis.events, strip_dir, fps=fps)
-    contact_sheet_ext = ".png" if (use_hlg_sdr or use_quicklook_srgb) else ".jpg"
+    keyframe_paths = save_keyframes_avfoundation_srgb(
+        video_path,
+        analysis.events,
+        keyframe_dir,
+        clang_cache_dir=str(config.get("avfoundation_clang_cache_dir", "/private/tmp/codex-clang-cache")),
+    )
+    frame_strip_paths = save_event_frame_strips_avfoundation_srgb(
+        video_path,
+        analysis.events,
+        strip_dir,
+        clang_cache_dir=str(config.get("avfoundation_clang_cache_dir", "/private/tmp/codex-clang-cache")),
+    )
+    contact_sheet_ext = ".png"
     contact_sheet_path = save_contact_sheet(
         analysis.events,
         keyframe_paths,
