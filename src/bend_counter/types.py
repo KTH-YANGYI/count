@@ -92,3 +92,79 @@ class AnalysisSummary:
     fps: float
     used_audio_candidates: int = 0
     notes: list[str] = field(default_factory=list)
+
+
+@dataclass(slots=True)
+class AudioScoreSeries:
+    time_s: np.ndarray
+    score: np.ndarray
+    threshold: np.ndarray
+    low_threshold: np.ndarray
+    envelope_z: np.ndarray
+    rms_z: np.ndarray
+    flux_z: np.ndarray
+    high_band_z: np.ndarray
+    target_ratio_z: np.ndarray
+
+
+@dataclass(slots=True)
+class MaxStrokeEvent:
+    event_index: int
+    timestamp_sec: float
+    frame_index: int
+    confidence: float
+    detection_type: str
+    score: float
+    estimated_period_sec: float
+    audio_to_frame_offset_sec: float
+    active_window_id: int
+    candidate_time_sec: float
+    threshold: float
+    prominence: float
+    filled: bool
+    cycle_index: int = 0
+    half_cycle_index: int = 0
+    phase_index: int = 0
+    phase_label: str = ""
+    rejected_reason: str = ""
+    confidence_label: str = ""
+    score_margin: float = 0.0
+    gap_prev_sec: float | None = None
+    period_error_sec: float | None = None
+    gap_multiple: float | None = None
+    expected_missing_periods: int = 0
+    gap_anomaly: str = ""
+    phase_anomaly: str = ""
+    review_required: bool = False
+    review_reasons: str = ""
+    visual_quality_score: float = 1.0
+    visual_obstruction_score: float = 0.0
+    is_valid_event: bool = False
+    validity_reason: str = ""
+
+
+@dataclass(slots=True)
+class MaxStrokeCandidate:
+    candidate_id: int
+    time_s: float
+    score: float
+    threshold: float
+    low_threshold: float
+    prominence: float
+    width_s: float
+    accepted: bool = False
+    rejected_reason: str = ""
+    active_window_id: int = 0
+    detection_type: str = "candidate"
+
+
+@dataclass(slots=True)
+class MaxStrokeAnalysis:
+    events: list[MaxStrokeEvent]
+    candidates: list[MaxStrokeCandidate]
+    rejected_candidates: list[MaxStrokeCandidate]
+    score_series: AudioScoreSeries
+    fps: float
+    audio_sr: int
+    video_duration_sec: float
+    estimated_period_sec: float

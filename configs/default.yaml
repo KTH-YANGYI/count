@@ -35,3 +35,72 @@ audio:
 
 output:
   save_plots: true
+
+max_stroke:
+  candidate_source: legacy_main_peak
+  two_phase_enabled: true
+  phase_start_index: 1
+  phase_anchor_time_sec:
+  phase_anchor_label: ""
+  phase_anchor_max_distance_sec: 1.0
+  phase_labels:
+    - positive
+    - negative
+  phase_confidence_penalty: 0.18
+  valid_after_sec: 0.0
+  valid_min_confidence: 0.50
+  valid_include_segment_restart: true
+  target_sr: 16000
+  bandpass_low_hz: 300
+  bandpass_high_hz: 3000
+  high_band_low_hz: 2500
+  high_band_high_hz: 7000
+  frame_ms: 40
+  hop_ms: 20
+  threshold_window_sec: 8.0
+  threshold_k: 3.2
+  low_threshold_k: 1.4
+  global_threshold_quantile: 0.96
+  low_global_threshold_quantile: 0.78
+  score_smooth_ms: 80
+  min_peak_distance_sec: 1.30
+  prominence: 2.0
+  low_prominence: 1.0
+  idle_gap_sec: 5.0
+  run_split_gap_sec: 0.0
+  min_events_per_active_window: 2
+  min_periodic_run_events: 3
+  min_periodic_gap_fraction: 0.60
+  reject_isolated_runs: true
+  keep_isolated_high_confidence_events: true
+  isolated_min_score_margin: 0.75
+  period_min_sec: 1.45
+  period_max_sec: 2.65
+  default_period_sec: 1.96
+  period_tolerance: 0.35
+  fill_search_sec: 0.35
+  max_missing_periods_to_fill: 3
+  fill_min_score_margin: -0.05
+  allow_predicted_fill_without_peak: false
+  audio_to_frame_offset_sec: 0.0
+  start_margin_sec: 1.0
+  end_margin_sec: 1.0
+  contact_sheet_columns: 8
+  contact_sheet_thumb_width: 220
+  keyframe_export_mode: opencv
+  hlg_sdr_percentile: 99.8
+  hlg_sdr_exposure: 1.0
+  quicklook_render_size: 1920
+  legacy_envelope_smooth_ms: 20
+  legacy_baseline_window_sec: 1.0
+  legacy_high_k: 5.0
+  legacy_low_k: 2.5
+  legacy_merge_gap_ms: 80
+  legacy_min_event_ms: 10
+  legacy_max_event_ms: 400
+  legacy_min_cycle_gap_ms: 350
+  legacy_peak_lockout_ms: 1300
+  legacy_prominence_quantile: 0.80
+  legacy_prominence_ratio: 0.45
+  legacy_prominence_threshold_scale: 0.85
+  legacy_min_relative_height: 0.50

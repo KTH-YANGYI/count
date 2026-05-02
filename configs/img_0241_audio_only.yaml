@@ -1,0 +1,13 @@
+max_stroke:
+  valid_after_sec: 8.0
+  phase_anchor_time_sec: 10.0
+  phase_anchor_label: negative
+  phase_anchor_max_distance_sec: 1.0
+  run_split_gap_sec: 3.2
+  min_periodic_run_events: 3
+  keep_isolated_high_confidence_events: false
+  valid_include_segment_restart: true
+  keyframe_export_mode: quicklook_srgb
+  hlg_sdr_percentile: 99.8
+  hlg_sdr_exposure: 1.0
+  quicklook_render_size: 1920
